@@ -1,0 +1,133 @@
+<html>
+<head>
+    <title>The Secret Life of Pets - Story</title>
+    <style>
+        body{
+            background-color: #eef6ff;
+            color: #1f3552;
+            font-family: Arial;
+        }
+        .sec1{
+            display: grid;
+            grid-template-areas:
+                "nav header header header"
+                "sidebar hero hero hero"
+                "sidebar card1 card2 card3"
+                "footer footer footer footer";
+            grid-template-columns: 1fr 1.3fr 1.3fr 1.3fr;
+            grid-template-rows: 70px 170px 300px 65px;
+            gap: 12px;
+            padding: 15px;
+        }
+        .sec1 div{
+            background-color: white;
+            text-align: center;
+            border: 1px solid #c8d9eb;
+        }
+        .sec1 div.nav{
+            grid-area: nav;
+            background-color: #ff9f43;
+            color: white;
+        }
+        .sec1 div.header{
+            grid-area: header;
+            background-color: #2e86de;
+            display: flex;
+            justify-content: center;
+        }
+        .sec1 div.sidebar{
+            grid-area: sidebar;
+            background-color: #74b9ff;
+            color: white;
+        }
+        .sec1 div.hero{
+            grid-area: hero;
+            background-color: #dff1ff;
+        }
+        .sec1 div.card1{
+            grid-area: card1;
+        }
+        .sec1 div.card2{
+            grid-area: card2;
+            background-color: #fff4e8;
+        }
+        .sec1 div.card3{
+            grid-area: card3;
+        }
+        .sec1 div.footer{
+            grid-area: footer;
+            background-color: #2e86de;
+            color: white;
+        }
+        img{
+            width: 85%;
+            height: 150px;
+            object-fit: cover;
+            margin-top: 18px;
+            border: 2px solid #d6e7f7;
+        }
+        h1{
+            font-size: 38px;
+        }
+        p{
+            margin: 15px;
+        }
+        a{
+            text-decoration: none;
+            padding: 25px;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+<div class="sec1">
+
+    <div class="nav">
+        <h2>PETS</h2>
+    </div>
+
+    <div class="header">
+        <a href="index.html">Нүүр</a>
+        <a href="pets.html">Амьтад</a>
+        <a href="story.html">Үйл явдал</a>
+        <a href="facts.html">Баримт</a>
+    </div>
+
+    <div class="sidebar">
+        <h2>Үйл явдал</h2>
+        <p>Шинэ нохой ирнэ</p>
+        <p>Хот дотор төөрнө</p>
+        <p>Шинэ найзууд</p>
+        <p>Аз жаргалтай төгсгөл</p>
+    </div>
+
+    <div class="hero">
+        <h1>Movie Story</h1>
+        <p>Максын амьдралд Дюк ирснээр бүх зүйл өөрчлөгдөнө.</p>
+    </div>
+
+    <div class="card1">
+        <img src="https://i.ytimg.com/vi/UZJVc_JTI_w/hqdefault.jpg">
+        <h2>New Friend</h2>
+        <p>Максын эзэн гэртээ Дюк гэдэг шинэ нохой авчирдаг.</p>
+    </div>
+
+    <div class="card2">
+        <img src="https://i.ytimg.com/vi/i-80SGWfEjM/hqdefault.jpg">
+        <h2>Big Adventure</h2>
+        <p>Макс, Дюк хоёр Нью-Йорк хотод адал явдалтай учирдаг.</p>
+    </div>
+
+    <div class="card3">
+        <img src="https://i.ytimg.com/vi/4C5nvxukXn8/hqdefault.jpg">
+        <h2>Happy Ending</h2>
+        <p>Тэд эцэст нь гэртээ буцаж, эвлэрдэг.</p>
+    </div>
+
+    <div class="footer">
+        <p>The Secret Life of Pets | Тэмүүлэн | 2026</p>
+    </div>
+
+</div>
+</body>
+</html>
